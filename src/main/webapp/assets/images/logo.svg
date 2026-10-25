@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="40" height="40">
+  <defs>
+    <linearGradient id="bloodGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#dc2626" />
+      <stop offset="100%" stop-color="#991b1b" />
+    </linearGradient>
+  </defs>
+  <!-- Blood Drop Shape -->
+  <path d="M50 8 C50 8 18 50 18 68 A32 32 0 0 0 82 68 C82 50 50 8 50 8 Z" fill="url(#bloodGrad)" />
+  <!-- White Lifeline / Heartbeat Pulse -->
+  <path d="M30 68 L40 68 L45 58 L52 78 L58 64 L63 68 L70 68" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

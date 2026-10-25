@@ -1,0 +1,472 @@
+/* ==========================================================================
+   LifeLine Blood Bank Management System - Custom Stylesheet
+   Theme: Crimson Medical Red (#a81c24), Dark Navy (#102a43), Clean Slate (#f8fafc)
+   ========================================================================== */
+
+:root {
+    --primary-red: #a81c24;
+    --primary-dark: #821017;
+    --primary-light: #fbebee;
+    --secondary-navy: #102a43;
+    --navy-light: #243b53;
+    --navy-dark: #0b1a2d;
+    --text-main: #1f2937;
+    --text-muted: #64748b;
+    --bg-light: #f8fafc;
+    --card-border: #e2e8f0;
+    --success-green: #0d9488;
+    --warning-amber: #d97706;
+    --danger-red: #dc2626;
+    --info-blue: #0284c7;
+    --sidebar-width: 260px;
+    --border-radius: 10px;
+    --box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.07), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+    --box-shadow-hover: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.07);
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+    color: var(--text-main);
+    background-color: var(--bg-light);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ==========================================================================
+   Public Navigation & Brand
+   ========================================================================== */
+.navbar-lifeline {
+    background: #ffffff;
+    border-bottom: 2px solid #f1f5f9;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+.brand-text {
+    font-weight: 800;
+    font-size: 1.4rem;
+    color: var(--secondary-navy);
+    letter-spacing: -0.5px;
+}
+
+.brand-text span {
+    color: var(--primary-red);
+}
+
+.nav-link {
+    font-weight: 500;
+    color: var(--secondary-navy);
+    padding: 0.5rem 1rem !important;
+    transition: color 0.2s ease;
+}
+
+.nav-link:hover, .nav-link.active {
+    color: var(--primary-red) !important;
+}
+
+.btn-blood {
+    background-color: var(--primary-red);
+    color: #ffffff;
+    font-weight: 600;
+    border-radius: 8px;
+    padding: 0.6rem 1.4rem;
+    border: none;
+    transition: all 0.2s ease;
+}
+
+.btn-blood:hover {
+    background-color: var(--primary-dark);
+    color: #ffffff;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(168, 28, 36, 0.3);
+}
+
+.btn-outline-blood {
+    border: 2px solid var(--primary-red);
+    color: var(--primary-red);
+    font-weight: 600;
+    border-radius: 8px;
+    padding: 0.5rem 1.2rem;
+    background: transparent;
+    transition: all 0.2s ease;
+}
+
+.btn-outline-blood:hover {
+    background-color: var(--primary-red);
+    color: #ffffff;
+}
+
+.btn-navy {
+    background-color: var(--secondary-navy);
+    color: #ffffff;
+    font-weight: 600;
+    border-radius: 8px;
+    padding: 0.6rem 1.4rem;
+    border: none;
+    transition: all 0.2s ease;
+}
+
+.btn-navy:hover {
+    background-color: var(--navy-dark);
+    color: #ffffff;
+}
+
+/* ==========================================================================
+   Hero Section
+   ========================================================================== */
+.hero-section {
+    background: linear-gradient(135deg, #0b1a2d 0%, #102a43 60%, #1e3a5f 100%);
+    color: #ffffff;
+    padding: 5rem 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -20%;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(168, 28, 36, 0.25) 0%, transparent 70%);
+    border-radius: 50%;
+}
+
+.hero-title {
+    font-size: 3rem;
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -1px;
+}
+
+.hero-title span {
+    color: #f87171;
+}
+
+.hero-lead {
+    font-size: 1.25rem;
+    color: #cbd5e1;
+    margin: 1.5rem 0 2rem;
+    line-height: 1.6;
+}
+
+/* ==========================================================================
+   Blood Group Stock Cards
+   ========================================================================== */
+.stock-card {
+    background: #ffffff;
+    border: 1px solid var(--card-border);
+    border-radius: var(--border-radius);
+    padding: 1.5rem 1rem;
+    text-align: center;
+    transition: all 0.25s ease;
+    box-shadow: var(--box-shadow);
+    position: relative;
+    overflow: hidden;
+}
+
+.stock-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--box-shadow-hover);
+    border-color: #cbd5e1;
+}
+
+.stock-card.critical {
+    border-left: 5px solid var(--danger-red);
+    background: #fffafa;
+}
+
+.stock-card.low-stock {
+    border-left: 5px solid var(--warning-amber);
+    background: #fffdfa;
+}
+
+.stock-card.normal {
+    border-left: 5px solid var(--success-green);
+}
+
+.stock-badge-group {
+    display: inline-block;
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--primary-red);
+    background: var(--primary-light);
+    border-radius: 50%;
+    width: 58px;
+    height: 58px;
+    line-height: 58px;
+    margin-bottom: 0.75rem;
+}
+
+.stock-number {
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: var(--secondary-navy);
+    line-height: 1;
+}
+
+.stock-label {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-top: 0.25rem;
+}
+
+/* ==========================================================================
+   Admin Layout & Sidebar
+   ========================================================================== */
+.admin-wrapper {
+    display: flex;
+    min-height: 100vh;
+}
+
+.admin-sidebar {
+    width: var(--sidebar-width);
+    background: var(--secondary-navy);
+    color: #ffffff;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    border-right: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.sidebar-brand {
+    padding: 1.5rem;
+    background: var(--navy-dark);
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-weight: 700;
+    font-size: 1.2rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.sidebar-nav {
+    list-style: none;
+    padding: 1rem 0;
+    margin: 0;
+    flex: 1;
+}
+
+.sidebar-nav .nav-item {
+    margin: 0.2rem 0.8rem;
+}
+
+.sidebar-nav .nav-link {
+    color: #94a3b8 !important;
+    padding: 0.75rem 1rem !important;
+    border-radius: 8px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    transition: all 0.2s ease;
+}
+
+.sidebar-nav .nav-link i {
+    font-size: 1.2rem;
+    width: 24px;
+    text-align: center;
+}
+
+.sidebar-nav .nav-link:hover {
+    background: rgba(255, 255, 255, 0.06);
+    color: #ffffff !important;
+}
+
+.sidebar-nav .nav-link.active {
+    background: var(--primary-red);
+    color: #ffffff !important;
+    font-weight: 600;
+}
+
+.admin-main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    background-color: #f1f5f9;
+}
+
+.admin-topbar {
+    background: #ffffff;
+    height: 70px;
+    border-bottom: 1px solid var(--card-border);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 2rem;
+}
+
+.admin-content {
+    padding: 2rem;
+    flex: 1;
+}
+
+/* ==========================================================================
+   Metrics Cards
+   ========================================================================== */
+.metric-card {
+    background: #ffffff;
+    border-radius: var(--border-radius);
+    padding: 1.5rem;
+    box-shadow: var(--box-shadow);
+    border: 1px solid var(--card-border);
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    transition: all 0.2s ease;
+}
+
+.metric-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--box-shadow-hover);
+}
+
+.metric-icon {
+    width: 58px;
+    height: 58px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.75rem;
+    flex-shrink: 0;
+}
+
+.metric-icon.red { background: #fee2e2; color: #dc2626; }
+.metric-icon.navy { background: #e0f2fe; color: #0369a1; }
+.metric-icon.green { background: #ccfbf1; color: #0f766e; }
+.metric-icon.amber { background: #fef3c7; color: #b45309; }
+
+.metric-data h3 {
+    font-size: 1.8rem;
+    font-weight: 800;
+    margin: 0;
+    color: var(--secondary-navy);
+    line-height: 1;
+}
+
+.metric-data p {
+    margin: 0.3rem 0 0;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+/* ==========================================================================
+   Data Tables & Badges
+   ========================================================================== */
+.card-lifeline {
+    background: #ffffff;
+    border-radius: var(--border-radius);
+    border: 1px solid var(--card-border);
+    box-shadow: var(--box-shadow);
+    overflow: hidden;
+}
+
+.card-lifeline .card-header {
+    background: #ffffff;
+    border-bottom: 1px solid var(--card-border);
+    padding: 1.25rem 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.card-lifeline .card-title {
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin: 0;
+    color: var(--secondary-navy);
+}
+
+.table-custom {
+    margin-bottom: 0;
+}
+
+.table-custom thead th {
+    background: #f8fafc;
+    color: #475569;
+    font-weight: 600;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-bottom: 1px solid var(--card-border);
+    padding: 0.9rem 1.2rem;
+}
+
+.table-custom tbody td {
+    padding: 1rem 1.2rem;
+    vertical-align: middle;
+    border-bottom: 1px solid #f1f5f9;
+    font-size: 0.92rem;
+}
+
+.table-custom tbody tr:hover {
+    background-color: #f8fafc;
+}
+
+/* Status Badges */
+.badge-status {
+    padding: 0.35rem 0.75rem;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    display: inline-block;
+}
+
+.badge-active { background: #dcfce7; color: #15803d; }
+.badge-pending { background: #fef3c7; color: #b45309; }
+.badge-approved { background: #e0e7ff; color: #4338ca; }
+.badge-issued { background: #ccfbf1; color: #0f766e; }
+.badge-rejected { background: #fee2e2; color: #b91c1c; }
+.badge-critical { background: #fecaca; color: #991b1b; }
+.badge-low-stock { background: #ffedd5; color: #c2410c; }
+.badge-normal { background: #dcfce7; color: #166534; }
+
+/* Blood Group Pill */
+.blood-pill {
+    font-weight: 800;
+    padding: 0.25rem 0.65rem;
+    border-radius: 6px;
+    background: var(--primary-light);
+    color: var(--primary-red);
+    display: inline-block;
+    border: 1px solid #fecdd3;
+}
+
+/* ==========================================================================
+   Public Footer
+   ========================================================================== */
+.footer-lifeline {
+    background: var(--navy-dark);
+    color: #94a3b8;
+    margin-top: auto;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.footer-lifeline a {
+    color: #cbd5e1;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.footer-lifeline a:hover {
+    color: #ffffff;
+}
+
+/* Responsive adjust */
+@media (max-width: 992px) {
+    .admin-wrapper {
+        flex-direction: column;
+    }
+    .admin-sidebar {
+        width: 100%;
+    }
+}
