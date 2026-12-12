@@ -1,29 +1,27 @@
-# LifeLine Blood Bank Management System - Git Ignore
-
-# Maven build artifacts
 target/
 *.war
 *.jar
 
-# IDE specific files
 .idea/
 *.iml
 *.iws
 *.ipr
+
 .project
 .classpath
 .settings/
 .vscode/
 
-# Local configuration files containing credentials
 .env
+.env.*
+!.env.example
+
 src/main/resources/db.properties
 
-# Logs
 *.log
 logs/
 
-# Operating System files
 .DS_Store
 Thumbs.db
 desktop.ini
+
